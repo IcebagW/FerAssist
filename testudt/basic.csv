@@ -1,0 +1,8 @@
+timestamp,feature_enable,delay_ms,mode
+0,0,0,INIT
+1,0,0,INIT
+2,1,120,READY
+3,1,130,READY
+4,1,125,RUN
+5,1,118,RUN
+6,0,0,STOP
